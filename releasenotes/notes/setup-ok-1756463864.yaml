@@ -1,0 +1,5 @@
+---
+other:
+  - |
+    Environment verified: fork + upstream configured; tox runs with OpenStack
+    upper-constraints; unit test report was generated locally.
